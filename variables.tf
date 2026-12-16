@@ -26,7 +26,7 @@ EOT
         (can(regex("^[a-zA-Z0-9]([-._a-zA-Z0-9]{0,48}[a-zA-Z0-9])?$", v.name))) || (contains(["$Default"], v.name))
       )
     ])
-    error_message = "any of: The consumer group name can contain only letters, numbers, periods (.), hyphens (-),and underscores (_), up to 50 characters, and it must begin and end with a letter or number.; must be one of: $Default"
+    error_message = "any of: The consumer group name can contain only letters, numbers, periods (.), hyphens (-),and underscores (_), up to 50 characters, and it must begin and end with a letter or number.; must be one of: \"$Default\""
   }
   validation {
     condition = alltrue([
